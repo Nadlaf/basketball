@@ -1,0 +1,472 @@
+html{
+    scroll-behavior: smooth;
+}
+
+body{
+    margin: 0;
+    background-color: burlywood;
+    background: url(https://wallpapercave.com/wp/8tUhBKS.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-position: top;
+    font-family: 'Chivo Mono', monospace, Arial, Helvetica, sans-serif;
+}
+
+.page{
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    position: relative;
+}
+
+header{
+    margin-top: 0px;
+    z-index: 1;
+}
+
+.menu{
+    margin: 0;
+    padding: 0;
+}
+
+.menu ul,
+.menu ol{
+    list-style: none;
+}
+
+.menu > ul{
+    display: flex;
+    justify-content: center;
+}
+
+.menu > ul li a{
+    display: block;
+    background: rgb(170, 170, 170);
+    padding: 15px 30px 15px 40px;
+    font-size: 14px;
+    color: black;
+    text-decoration: none;
+    text-transform: uppercase;
+    transition: all 0.5s ease;
+}
+
+.menu > ul li{
+    position: relative;
+    border-left: 2px solid black;
+    border-top: 2px solid black;
+    border-bottom: 2px solid black;
+}
+
+.menu > ul li > a i.fa{
+    position: absolute;
+    top: 15px;
+    left: 12px;
+    font-size: 18px;
+}
+
+.menu > ul li:first-child{
+    border-left: 2px solid black;
+}
+
+#border_fix{
+    border-right: 2px solid black;
+}
+
+.menu li a:hover{
+    background: black;
+    color: white;
+    box-shadow: 1px 5px 10px -5px black;
+    transition: all 0.5s ease;
+}
+
+.menu li ul{
+    position: absolute;
+    min-width: 150px;
+    left: -42px;
+    display: none;
+}
+
+.up{
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    z-index: 10;
+}
+
+.up a{
+    width: 50px;
+    height: 50px;
+    background: white;
+    color: black;
+    text-align: center;
+    display: block;
+    line-height: 50px;
+    border-radius: 50%;
+    transition: .5s;
+}
+
+.up a:hover{
+    background: black;
+    color: white;
+}
+
+footer{
+    width: 100%;
+    height: auto;
+    background: rgb(20, 20, 20);
+    margin: 0 auto;
+    text-align: center;
+    padding-top: 20px;
+    color: white;
+}
+
+footer a{
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+    margin-left: 10px;
+}
+
+footer p{
+    color: white;
+    font-size: 19px;
+    font-weight: 550;
+    text-transform: uppercase;
+}
+
+.source{
+    text-align: left;
+    color: white;
+    text-transform: none;
+    font-weight: 100;
+    padding: 5px 15px;
+}
+
+footer nav a:hover{
+    border-bottom: 1px solid white;
+}
+
+.social img{
+    max-height: 40px;
+    border-radius: 50%;
+    transition: 0.5s;
+}
+
+.social img:hover{
+    transition: 0.5s;
+    border-radius: 25%;
+}
+
+#twitter:hover{
+    background: #00a6de;
+    transition: 0.5s;
+    border-radius: 25%;
+}
+
+#telegram:hover{
+    background: #0098ff;
+    transition: 0.5s;
+    border-radius: 25%;
+}
+
+#facebook:hover{
+    background: #3b5998;
+    transition: 0.5s;
+    border-radius: 25%;
+}
+
+.main_href{
+    text-decoration: none;
+    color: #afafaf;
+    transition: 0.3s;
+}
+
+.main_href:hover{
+    color: gray;
+}
+
+.div_main{
+    margin: 20px;
+    padding: 10px;
+    color: white;
+    border: 1px solid black;
+    background: rgb(31, 31, 31);
+    max-width: 70%;
+    border-radius: 10px;
+    opacity: 0.995;
+}
+
+.div_main2{
+    margin: 20px;
+    padding: 10px;
+    color: white;
+    border: 1px solid black;
+    background: rgb(31, 31, 31);
+    max-width: 67%;
+    border-radius: 10px;
+    opacity: 0.995;
+}
+
+#img{
+    max-width: 20%;
+    position: absolute;
+    top: 15%;
+    right: 50px;
+    border: 5px solid rgb(31, 31, 31);
+    border-radius: 50px;
+    transition: 0.4s;
+}
+
+#img:hover{
+    border-radius: 0;
+    transition: 0.4s;
+}
+
+#img1-2{
+    max-width: 20%;
+    position: absolute;
+    top: 58%;
+    right: 50px;
+    border: 5px solid rgb(31, 31, 31);
+    border-radius: 50px;
+    transition: 0.4s;
+}
+
+#img1-2:hover{
+    border-radius: 0;
+    transition: 0.4s;
+}
+
+#img2{
+    max-width: 25%;
+    position: absolute;
+    right: 10px;
+    top: 100px;
+    border: 5px solid rgb(31, 31, 31);
+    border-radius: 50px;
+    transition: 0.4s;
+    display: flex;
+    justify-content: space-between;
+}
+
+#img2:hover{
+    border-radius: 0;
+    transition: 0.4s;
+}
+
+#img2-2{
+    max-width: 25%;
+    position: absolute;
+    right: 10px;
+    top: 700px;
+    border: 5px solid rgb(31, 31, 31);
+    border-radius: 50px;
+    transition: 0.4s;
+}
+
+#img2-2:hover{
+    border-radius: 0;
+    transition: 0.4s;
+}
+
+#img2-3{
+    max-width: 25%;
+    position: absolute;
+    right: 10px;
+    top: 1300px;
+    border: 5px solid rgb(31, 31, 31);
+    border-radius: 50px;
+    transition: 0.4s;
+}
+
+#img2-3:hover{
+    border-radius: 0;
+    transition: 0.4s;
+}
+
+#img2-4{
+    max-width: 150px;
+    border: 5px solid rgb(20, 20, 20);
+    margin: 10px;
+    transition: 1s;
+}
+
+#img2-4:hover{
+    max-width: 250px;
+    border-radius: 10px;
+    transition: 1s;
+}
+
+#img3{
+    max-width: 300px;
+    height: auto;
+    margin: 10px 20px;
+    border: 4px solid rgb(31, 31, 31);
+    border-radius: 10px;
+    transition: 1s;
+}
+
+#img3:hover{
+    max-width: 700px;
+    border: 5px solid rgb(31, 31, 31);
+    margin: 10px;
+    transition: 0.4s;
+}
+
+.img_div{
+    text-align: center;
+    max-width: 250px;
+    margin: auto;
+}
+
+.img_div p{
+    border: 2px solid rgb(20, 20, 20);
+    background: #373737;
+    padding: 5px;
+}
+
+#video{
+    margin: 0px auto;
+}
+
+#index_h2{
+    color: white;
+    text-align: center;
+    padding: 5px;
+    background: rgb(31, 31, 31);
+    border: 2px solid black;
+    border-radius: 8px;
+    opacity: 0.995;
+}
+
+#basketball{
+    position: relative;
+    right: -25%;
+    max-width: 50%;
+    text-align: center;
+    border: thick double rgb(10, 10, 10);
+    background: #474747;
+    border-radius: 7px;
+    opacity: 0.995;
+}
+
+.div_border{
+    border: 2px solid rgb(10, 10, 10);
+    max-width: 30%;
+    padding: 5px;
+    text-align: center;
+    margin: 0 40px;
+    border-radius: 5px;
+}
+
+.div_border ol{
+    text-align: left;
+    list-style: none;
+}
+
+.interesting_fact_div{
+    color: rgb(31, 31, 31);
+    transition: 1s;
+}
+
+.interesting_fact_div:hover{
+    color: white;
+    transition: 1s;
+}
+
+.interesting_fact_div h3{
+    background: none;
+    color: white;
+}
+
+#interesting_fact_div_p{
+    color: white;
+    text-transform: uppercase;
+    transition: 1s;
+}
+
+#interesting_fact_div_p:hover{
+    color: rgb(31, 31, 31);
+    transition: 1s;
+}
+
+.first_rules{
+    background: #373737;
+    padding: 10px 50px;
+    border: 2px solid rgb(20, 20, 20);
+    border-radius: 10px;
+    margin: 20px;
+    opacity: 0.99;
+}
+
+.stadium{
+    text-align: center;
+    background: #373737;
+    padding: 10px;
+    color: white;
+    border: 2px solid rgb(10, 10, 10);
+    border-radius: 10px;
+    max-width: 600px;
+    height: auto;
+    margin: auto;
+}
+
+.div_main3{
+    margin: 10px 10px;
+    padding: 10px;
+    color: white;
+    border: 1px solid black;
+    background: rgb(31, 31, 31);
+    max-width: 66.6%;
+    float: right;
+    display: inline-block;
+    border-radius: 10px;
+    opacity: 0.995;
+}
+
+.image_div{
+    display: inline-block;
+}
+
+.image_div img{
+    max-width: 300px;
+    margin: 10px 35px;
+    border: 3px solid rgb(31, 31, 31);
+    border-radius: 50px;
+    transition: 1s;
+}
+
+.image_div img:hover{
+    border-radius: 0;
+}
+
+.div_main4{
+    margin: 10px 10px;
+    padding: 10px;
+    color: white;
+    border: 1px solid black;
+    background: rgb(31, 31, 31);
+    max-width: 62.6%;
+    float: left;
+    display: inline-block;
+    border-radius: 10px;
+    opacity: 0.995;
+}
+
+.image_div2{
+    display: inline-block;
+}
+
+.image_div2 img{
+    max-width: 350px;
+    margin: 60px 35px;
+    border: 3px solid rgb(31, 31, 31);
+    border-radius: 50px;
+    transition: 1s;
+}
+
+.image_div2 img:hover{
+    border-radius: 0;
+}
